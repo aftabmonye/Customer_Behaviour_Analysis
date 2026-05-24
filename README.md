@@ -213,4 +213,4 @@ This project demonstrates practical skills in data analytics, SQL, visualization
 **Aftab Monye**
 Data Analytics Project
 GitHub: https://github.com/aftabmonye
-LinkedIn: https://www.linkedin.com/in/aftab-monye
+LinkedIn: https://www.linkedin.com/in/aftab-monye-3774a13a3
